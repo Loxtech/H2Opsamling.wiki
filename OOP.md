@@ -2,7 +2,7 @@
 ### Foregående målpinde
 1. Eleven kan anvende et objektorienteret programmeringssprog til at udarbejde konsolprogrammer, der indeholder flere klasser og er i overensstemmelse med OOP konceptet.
   
-### Nuværende målpinde
+### Aktuelle målpinde
 11. Eleven kan skelne mellem override og overload af metoder.  
 12. Eleven kan begrunde valget af "access modifiers"/virkefelter.  
 13. Eleven kan oprette og implementere et selvudviklet interface.  
