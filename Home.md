@@ -17,3 +17,6 @@
 ## Projekt Opgave
 
 ### [Dating App](https://github.com/Loxtech/H2Opsamling/wiki/Dating-App)
+
+## Lokale Undervisningsplan(LUP)
+### [LUP](https://tec.itslearning.com/planner/hVNRcIzOx0uRev66BxSb5g)
